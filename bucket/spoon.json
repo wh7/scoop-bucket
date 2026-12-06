@@ -1,0 +1,25 @@
+{
+    "version": "0.0.10",
+    "description": "A wrapper around Scoop with improved performance and shell tab completion",
+    "homepage": "https://github.com/Bios-Marcel/spoon",
+    "license": "BSD-3-Clause",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Bios-Marcel/spoon/releases/download/v0.0.10/spoon.exe",
+            "hash": "72ab2d473d5bcd66e5df1baed8147e78228d40da7ddb0ce2192ec65e3dbf249e"
+        }
+    },
+    "bin": "spoon.exe",
+    "notes": [
+        "To enable tab completion, add the following line to your PowerShell profile ($PROFILE):",
+        "spoon completion powershell | Out-String | Invoke-Expression"
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Bios-Marcel/spoon/releases/download/v$version/spoon.exe"
+            }
+        }
+    }
+}
